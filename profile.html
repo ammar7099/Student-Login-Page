@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Dashboard</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+  <!-- Navbar -->
+  <nav class="navbar bg-primary shadow-sm">
+    <div class="container-fluid">
+
+      <div class="d-flex align-items-center gap-2">
+        <img src="logo.jpeg" width="45" height="45" class="rounded" alt="Logo">
+
+        <span class="navbar-brand text-dark fw-bold fs-4 mb-0">
+          Student Card
+        </span>
+      </div>
+
+      <a href="Cards.html" class="btn btn-dark fw-bold px-4">
+        Back...
+      </a>
+
+    </div>
+  </nav>
+
+  <div class="container my-4">
+
+    <!-- Profile Heading + Modal Button -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h2 class="fw-bold mb-0">Profile</h2>
+
+      <button type="button" class="btn btn-dark fw-bold px-4 shadow-sm" data-bs-toggle="modal"
+        data-bs-target="#exampleModal">
+        Edit Profile
+      </button>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+
+          <div class="modal-header">
+            <h5 class="modal-title" id="exampleModalLabel">
+              Edit Profile
+            </h5>
+
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+
+          <div class="modal-body">
+
+            <div class="mb-3">
+              <label class="form-label">Student Name</label>
+              <input type="text" class="form-control" value="Ali Ahmed">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" value="aliahmed@example.com">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Course</label>
+              <input type="text" class="form-control" value="Web & App Development">
+            </div>
+
+          </div>
+
+          <div class="modal-footer">
+            <button type="button" class="btn btn-dark" data-bs-dismiss="modal">
+              Close
+            </button>
+
+            <button type="button" class="btn btn-primary">
+              Save Changes
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Student Profile -->
+    <div class="row g-4 align-items-stretch">
+
+      <div class="col-md-4 col-lg-3">
+        <div class="card shadow-sm h-100">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWdhhX7PzXUxP0UmDI2Z2v9ClN_uxcgGN5vn9sb4J5Jw&s=10"
+            class="card-img-top" alt="Student">
+
+          <div class="card-body">
+
+            <h3 class="fw-bold text-center">
+              Hamdan Ali
+            </h3>
+
+            <p class="text-muted text-center">
+              A professional certified Web & App Developer by SMIT.
+            </p>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-8 col-lg-9">
+
+        <div class="card shadow-sm h-100 p-4">
+
+          <h3 class="fw-bold mb-4">
+            Student Details
+          </h3>
+
+          <div class="row g-3">
+
+            <div class="col-sm-6">
+              <label class="text-muted d-block">
+                Roll Number
+              </label>
+              <strong class="fs-5">
+                482915
+              </strong>
+            </div>
+
+            <div class="col-sm-6">
+              <label class="text-muted d-block">
+                Course
+              </label>
+              <strong class="fs-5">
+                Web & App Development
+              </strong>
+            </div>
+
+            <div class="col-sm-6">
+              <label class="text-muted d-block">
+                Email Address
+              </label>
+              <strong class="fs-5">
+                hamdanali@example.com
+              </strong>
+            </div>
+
+            <div class="col-sm-6">
+              <label class="text-muted d-block">
+                 Address
+              </label>
+              <strong class="fs-5">
+                Gulshan-e-Iqbal, Karachi, Pakistan
+              </strong>
+            </div>
+
+            <div class="col-sm-6">
+              <label class="text-muted d-block">
+                 Timing
+              </label>
+              <strong class="fs-5">
+                11.00AM TO 1.00PM
+              </strong>
+            </div>
+
+            <div class="col-sm-6">
+              <label class="text-muted d-block">
+                Batch
+              </label>
+              <strong class="fs-5">
+                Batch 22
+              </strong>
+            </div>
+
+          </div>
+
+          <hr class="my-4">
+
+          <h4 class="fw-bold mb-3">
+            Skills & Experience
+          </h4>
+
+          <div class="d-flex flex-wrap gap-2">
+
+            <span class="badge bg-dark px-3 py-2 fs-6">
+              HTML5
+            </span>
+
+            <span class="badge bg-dark px-3 py-2 fs-6">
+              CSS3
+            </span>
+
+            <span class="badge bg-dark px-3 py-2 fs-6">
+              Bootstrap 5
+            </span>
+
+            <span class="badge bg-dark px-3 py-2 fs-6">
+              LinkedIn
+            </span>
+
+            <span class="badge bg-dark px-3 py-2 fs-6">
+              GitHub
+            </span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <hr class="my-4">
+
+    <!-- Navigation -->
+    <ul class="nav nav-pills bg-white p-2 rounded shadow-sm justify-content-center">
+
+      <li class="nav-item">
+        <a class="nav-link text-dark fw-bold" href="Assignments.html">
+          Assignments
+        </a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link text-dark fw-bold" href="quizes & Test.html">
+          Quizzes & Tests
+        </a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link text-dark fw-bold" href="attendance.html">
+          Attendance
+        </a>
+      </li>
+
+    </ul>
+
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
