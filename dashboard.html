@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+    <nav class="navbar bg-primary shadow-sm">
+        <div class="container-fluid d-flex align-items-center justify-content-between">
+
+            <div class="d-flex align-items-center gap-2" style="margin-left: 60px;">
+                <img src="logo.jpeg" width="45" height="45" class="rounded" alt="Logo">
+                <span class="navbar-brand text-dark fw-bold mb-0 fs-4">
+                    Teacher Login Portal
+                </span>
+            </div>
+            <div style="margin-right: 60px;">
+            <a href="index.html" class="btn btn-dark fw-bold btn-lg px-4 py-2 shadow-sm">Logout</a>
+        </div>
+    </nav>
+    </div>
+    </nav>
+
+    <div class="container my-4">
+        <h2 class="fw-bold text-dark mb-4">Dashboard</h2>
+
+        <div class="row g-3 mb-4">
+            <div class="col-12 col-md-4">
+                <div class="card text-bg-dark shadow-sm border-0 h-100">
+                    <div class="card-body">
+                        <h5 class="card-title text-dark-50 fw-semibold">Total Students</h5>
+                        <p class="card-text display-6 fw-bold mb-0">100</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="card text-bg-success shadow-sm border-0 h-100">
+                    <div class="card-body">
+                        <h5 class="card-title fw-semibold">Present Students</h5>
+                        <p class="card-text display-6 fw-bold mb-0">77</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="card text-bg-danger shadow-sm border-0 h-100">
+                    <div class="card-body">
+                        <h5 class="card-title fw-semibold">Absent Students</h5>
+                        <p class="card-text display-6 fw-bold mb-0">23</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-12">
+                <div class="card shadow-sm border-0">
+                    <div class="card-header bg-dark text-white fw-bold">
+                        Students Details List
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="table-responsive">
+                            <table class="table table-striped table-hover mb-0 align-middle">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Roll No</th>
+                                        <th>Student Name</th>
+                                        <th>Course / Class</th>
+                                        <th>Attendance Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>#5001</td>
+                                        <td>Muhammad Abdullah</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5002</td>
+                                        <td>Muhammad Hamza</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5003</td>
+                                        <td>Muhammad Talha</td>
+                                        <td>Graphic Design</td>
+                                        <td><span class="badge bg-danger">Absent</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5004</td>
+                                        <td>Muhammad Ayaan</td>
+                                        <td>Mobile App Dev</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5005</td>
+                                        <td>Abdul Rehman</td>
+                                        <td>Python Programming</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5006</td>
+                                        <td>Abdul Basit</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5007</td>
+                                        <td>Abdul Samad</td>
+                                        <td>Artificial Intelligence</td>
+                                        <td><span class="badge bg-danger">Absent</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5008</td>
+                                        <td>Abdul Rafay</td>
+                                        <td>Graphic Design</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5009</td>
+                                        <td>Ahmed Raza</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5010</td>
+                                        <td>Ahmed Hassan</td>
+                                        <td>Mob App Development</td>
+                                        <td><span class="badge bg-danger">Absent</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5011</td>
+                                        <td>Ahmed Bilal</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5012</td>
+                                        <td>Ali Hamza</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5013</td>
+                                        <td>Ali Hassan</td>
+                                        <td>Graphic Design</td>
+                                        <td><span class="badge bg-danger">Absent</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5014</td>
+                                        <td>Ali Haider</td>
+                                        <td>Mobile App Dev</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5015</td>
+                                        <td>Hassan Raza</td>
+                                        <td>Python Programming</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                </tbody>
+
+                                <tbody class="collapse" id="moreStudentsRow">
+                                    <tr>
+                                        <td>#5016</td>
+                                        <td>Hussain Ali</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5017</td>
+                                        <td>Usman Ghani</td>
+                                        <td>Artificial Intelligence</td>
+                                        <td><span class="badge bg-danger">Absent</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5018</td>
+                                        <td>Umar Farooq</td>
+                                        <td>Graphic Design</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5019</td>
+                                        <td>Zaid Ahmed</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-danger">Absent</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5020</td>
+                                        <td>Huzaifa Khan</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5021</td>
+                                        <td>Saad Ahmed</td>
+                                        <td>Python Programming</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5022</td>
+                                        <td>Ammar Ali</td>
+                                        <td>Graphic Design</td>
+                                        <td><span class="badge bg-danger">Absent</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5023</td>
+                                        <td>Adeel Ahmed</td>
+                                        <td>Artificial Intelligence</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5024</td>
+                                        <td>Danish Khan</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5025</td>
+                                        <td>Faisal Ahmed</td>
+                                        <td>Graphic Design</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5026</td>
+                                        <td>Imran Ali</td>
+                                        <td>Python Programming</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5027</td>
+                                        <td>Ibrahim Ahmed</td>
+                                        <td>Mobile App Dev</td>
+                                        <td><span class="badge bg-danger">Absent</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5028</td>
+                                        <td>Ismail Khan</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5029</td>
+                                        <td>Yahya Ahmed</td>
+                                        <td>Graphic Design</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5030</td>
+                                        <td>Yousuf Ali</td>
+                                        <td>Artificial Intelligence</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5031</td>
+                                        <td>Rayyan Ahmed</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5032</td>
+                                        <td>Sufyan Ali</td>
+                                        <td>Python Programming</td>
+                                        <td><span class="badge bg-danger">Absent</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5033</td>
+                                        <td>Taha Ahmed</td>
+                                        <td>Graphic Design</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5034</td>
+                                        <td>Salman Ahmed</td>
+                                        <td>Mobile App Dev</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5035</td>
+                                        <td>Shayan Ali</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5036</td>
+                                        <td>Anas Ahmed</td>
+                                        <td>Artificial Intelligence</td>
+                                        <td><span class="badge bg-danger">Absent</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5037</td>
+                                        <td>Haris Ali</td>
+                                        <td>Graphic Design</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5038</td>
+                                        <td>Shahzain Ahmed</td>
+                                        <td>Python Programming</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5039</td>
+                                        <td>Maaz Ahmed</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5040</td>
+                                        <td>Muaz Khan</td>
+                                        <td>Mobile App Dev</td>
+                                        <td><span class="badge bg-danger">Absent</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5041</td>
+                                        <td>Owais Ahmed</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5042</td>
+                                        <td>Sameer Ali</td>
+                                        <td>Graphic Design</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5043</td>
+                                        <td>Sami Ullah</td>
+                                        <td>Python Programming</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5044</td>
+                                        <td>Noman Ali</td>
+                                        <td>Artificial Intelligence</td>
+                                        <td><span class="badge bg-danger">Absent</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5045</td>
+                                        <td>Rayan Hassan</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5046</td>
+                                        <td>Fahad Ahmed</td>
+                                        <td>Mobile App Dev</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5047</td>
+                                        <td>Junaid Ali</td>
+                                        <td>Graphic Design</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5048</td>
+                                        <td>Kashan Ahmed</td>
+                                        <td>Python Programming</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5049</td>
+                                        <td>Rehan Ali</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-danger">Absent</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5050</td>
+                                        <td>Shakir Ahmed</td>
+                                        <td>Artificial Intelligence</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5051</td>
+                                        <td>Shayan Khan</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5052</td>
+                                        <td>Waleed Ahmed</td>
+                                        <td>Graphic Design</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5053</td>
+                                        <td>Zubair Ali</td>
+                                        <td>Python Programming</td>
+                                        <td><span class="badge bg-danger">Absent</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5054</td>
+                                        <td>Zain Ahmed</td>
+                                        <td>Mobile App Dev</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5055</td>
+                                        <td>Zain Ul Abideen</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5056</td>
+                                        <td>Adnan Ahmed</td>
+                                        <td>Artificial Intelligence</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5057</td>
+                                        <td>Arham Ali</td>
+                                        <td>Graphic Design</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5058</td>
+                                        <td>Asad Ahmed</td>
+                                        <td>Python Programming</td>
+                                        <td><span class="badge bg-danger">Absent</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5059</td>
+                                        <td>Ahsan Ali</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5060</td>
+                                        <td>Basit Ali</td>
+                                        <td>Mobile App Dev</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5061</td>
+                                        <td>Bilal Ahmed</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5062</td>
+                                        <td>Dawood Ahmed</td>
+                                        <td>Graphic Design</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5063</td>
+                                        <td>Ehsan Ali</td>
+                                        <td>Python Programming</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5064</td>
+                                        <td>Farhan Ahmed</td>
+                                        <td>Artificial Intelligence</td>
+                                        <td><span class="badge bg-danger">Absent</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5065</td>
+                                        <td>Faris Ali</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5066</td>
+                                        <td>Gohar Ali</td>
+                                        <td>Mobile App Dev</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5067</td>
+                                        <td>Hamdan Ahmed</td>
+                                        <td>Graphic Design</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5068</td>
+                                        <td>Hammad Ali</td>
+                                        <td>Python Programming</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5069</td>
+                                        <td>Hamza Sohail</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-danger">Absent</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5070</td>
+                                        <td>Hasnain Ali</td>
+                                        <td>Artificial Intelligence</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5071</td>
+                                        <td>Idrees Ahmed</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5072</td>
+                                        <td>Ilyas Ali</td>
+                                        <td>Graphic Design</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5073</td>
+                                        <td>Jibran Ahmed</td>
+                                        <td>Python Programming</td>
+                                        <td><span class="badge bg-danger">Absent</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5074</td>
+                                        <td>Jawad Ali</td>
+                                        <td>Mobile App Dev</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5075</td>
+                                        <td>Kamran Ahmed</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5076</td>
+                                        <td>Luqman Ali</td>
+                                        <td>Artificial Intelligence</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5077</td>
+                                        <td>Mobeen Ahmed</td>
+                                        <td>Graphic Design</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5078</td>
+                                        <td>Moin Ali</td>
+                                        <td>Python Programming</td>
+                                        <td><span class="badge bg-danger">Absent</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5079</td>
+                                        <td>Muzammil Ahmed</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5080</td>
+                                        <td>Nabeel Ahmed</td>
+                                        <td>Mobile App Dev</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5081</td>
+                                        <td>Naeem Ali</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5082</td>
+                                        <td>Naveed Ahmed</td>
+                                        <td>Graphic Design</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5083</td>
+                                        <td>Qasim Ali</td>
+                                        <td>Python Programming</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5084</td>
+                                        <td>Rashid Ahmed</td>
+                                        <td>Artificial Intelligence</td>
+                                        <td><span class="badge bg-danger">Absent</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5085</td>
+                                        <td>Rizwan Ali</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5086</td>
+                                        <td>Shabbir Ahmed</td>
+                                        <td>Mobile App Dev</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5087</td>
+                                        <td>Shahmeer Ali</td>
+                                        <td>Graphic Design</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5088</td>
+                                        <td>Shahroz Ahmed</td>
+                                        <td>Python Programming</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5089</td>
+                                        <td>Shoaib Ahmed</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-danger">Absent</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5090</td>
+                                        <td>Sultan Ali</td>
+                                        <td>Artificial Intelligence</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5091</td>
+                                        <td>Talal Ahmed</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5092</td>
+                                        <td>Umair Ahmed</td>
+                                        <td>Graphic Design</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5093</td>
+                                        <td>Waqar Ali</td>
+                                        <td>Python Programming</td>
+                                        <td><span class="badge bg-danger">Absent</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5094</td>
+                                        <td>Wasif Ahmed</td>
+                                        <td>Mobile App Dev</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5095</td>
+                                        <td>Yasir Ali</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5096</td>
+                                        <td>Zeeshan Ahmed</td>
+                                        <td>Artificial Intelligence</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5097</td>
+                                        <td>Zohaib Ali</td>
+                                        <td>Graphic Design</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5098</td>
+                                        <td>Zulfiqar Ahmed</td>
+                                        <td>Python Programming</td>
+                                        <td><span class="badge bg-danger">Absent</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5099</td>
+                                        <td>Abdullah Raza</td>
+                                        <td>Web Development</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#5100</td>
+                                        <td>Haseeb Ahmed</td>
+                                        <td>Mobile App Dev</td>
+                                        <td><span class="badge bg-success">Present</span></td>
+                                    </tr>
+                                </tbody>
+
+                                <tfoot class="table-light">
+                                    <tr>
+                                        <td colspan="4" class="text-center py-3">
+                                            <button class="btn btn-outline-dark btn-sm fw-bold px-4 shadow-sm"
+                                                type="button" data-bs-toggle="collapse"
+                                                data-bs-target="#moreStudentsRow" aria-expanded="false"
+                                                aria-controls="moreStudentsRow">
+                                                See More
+                                            </button>
+                                        </td>
+                                    </tr>
+                                </tfoot>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</html>
+</body>
+
+</html>
